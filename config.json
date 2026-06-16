@@ -1,0 +1,7 @@
+{
+  "STALE_DAYS_THRESHOLD": 90,
+  "CAMINHO_RH": "base_rh.json",
+  "CAMINHO_AD": "active_directory_sim.json",
+  "RELATORIO_HTML": "relatorio_auditoria_iam.html",
+  "ORDENS_MITIGACAO": "ordens_mitigacao.json"
+}

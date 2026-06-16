@@ -1,0 +1,26 @@
+[
+  {
+    "id_func": "F001",
+    "nome": "Gustavo Almeida",
+    "status": "Ativo",
+    "departamento": "Cybersecurity"
+  },
+  {
+    "id_func": "F002",
+    "nome": "Carlos Eduardo",
+    "status": "Desligado",
+    "departamento": "Suporte TI"
+  },
+  {
+    "id_func": "F003",
+    "nome": "Mariana Costa",
+    "status": "Ativo",
+    "departamento": "Financeiro"
+  },
+  {
+    "id_func": "F004",
+    "nome": "Rodrigo Silva",
+    "status": "Ativo",
+    "departamento": "Desenvolvimento"
+  }
+]

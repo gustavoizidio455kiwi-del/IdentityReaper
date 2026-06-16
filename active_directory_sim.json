@@ -1,0 +1,30 @@
+[
+  {
+    "usuario_rede": "galmeida",
+    "id_func": "F001",
+    "status_conta": "Ativa",
+    "ult_login_data": "2026-06-14",
+    "grupos_acesso": ["Domain Users", "SecOps_Admin"]
+  },
+  {
+    "usuario_rede": "ceduardo",
+    "id_func": "F002",
+    "status_conta": "Ativa",
+    "ult_login_data": "2026-06-04",
+    "grupos_acesso": ["Domain Users", "Suporte_L1"]
+  },
+  {
+    "usuario_rede": "mcosta",
+    "id_func": "F003",
+    "status_conta": "Ativa",
+    "ult_login_data": "2026-06-11",
+    "grupos_acesso": ["Domain Users", "Financeiro_Prod", "Suporte_L1"]
+  },
+  {
+    "usuario_rede": "rsilva",
+    "id_func": "F004",
+    "status_conta": "Ativa",
+    "ult_login_data": "2026-02-15",
+    "grupos_acesso": ["Domain Users", "Dev_Geral"]
+  }
+]
